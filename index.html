@@ -197,7 +197,7 @@ body{background:radial-gradient(ellipse at 50% -10%,rgba(214,181,109,.16),transp
       <span class="bd-bal" style="--c1:#fff6c2;--c2:#d4af37;--l:60%;--b:20px;--d:.45s"></span>
       <span class="bd-bal" style="--c1:#ffffff;--c2:#d9cbb0;--l:80%;--b:4px;--d:.2s"></span>
     </div>
-    <h2 class="bd-title">WELCOME TO THIÊN’S BIRTHDAY</h2>
+    <h2 class="bd-title">WILLKOMMEN ZU THIÊN’S GEBURTSTAG</h2>
   </section>
 
   <!-- BƯỚC 0: THIỆP ĐANG ĐÓNG -->
@@ -205,29 +205,29 @@ body{background:radial-gradient(ellipse at 50% -10%,rgba(214,181,109,.16),transp
     <div class="card closed invite" id="closed" role="button" tabindex="0" aria-label="Chạm để mở thiệp">
   <div class="badge"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 16l9 10 8-14 8 14 9-10-3 20H10z"/><circle cx="7" cy="14" r="2.6"/><circle cx="24" cy="10" r="2.8"/><circle cx="41" cy="14" r="2.6"/></svg></div>
   <h1>Thiệp mời sinh nhật</h1>
-  <p class="sub">Đặc quyền dành riêng cho những vị khách đặc biệt.</p>
-  <p class="tap">✨Chạm để mở thiệp✨</p>
+  <p class="sub">Đặc quyền chỉ dành riêng cho những vị khách đặc biệt.</p>
+  <p class="tap">🎂Chạm để mở thiệp🎂</p>
 </div>
   </div>
 
   <!-- BƯỚC 1: FORM -->
   <div class="card form invite" id="formBox" hidden>
   <div class="badge"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 16l9 10 8-14 8 14 9-10-3 20H10z"/><circle cx="7" cy="14" r="2.6"/><circle cx="24" cy="10" r="2.8"/><circle cx="41" cy="14" r="2.6"/></svg></div>
-  <h1>Thiệp mời sinh nhật</h1>
+  <h1>EXKLUSIVE GEBURTSTAGSEINLADUNG</h1>
   <p class="sub">Vui lòng điền thông tin để vào dự tiệc VIP nhé</p>
-  <label for="fullname"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.2-6 8-6s6.8 2 8 6"/></svg>Tên</label>
-  <input id="fullname" type="text" maxlength="60" placeholder="Ví dụ: A long" autocomplete="name">
-  <label for="age"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 21h16M5 21v-8h14v8M5 13c1.7 0 1.7-2 3.5-2s1.8 2 3.5 2 1.8-2 3.5-2 1.8 2 3 2M12 9V5"/></svg>Tuổi</label>
-  <input id="age" type="number" min="1" max="120" inputmode="numeric" placeholder="Ví dụ: 18">
-  <button class="btn" id="btn" onclick="submitForm()">Vào dự tiệc ✨</button>
+  <label for="fullname"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.2-6 8-6s6.8 2 8 6"/></svg>Name</label>
+  <input id="fullname" type="text" maxlength="60" placeholder="z. B.: A long" autocomplete="name">
+  <label for="age"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 21h16M5 21v-8h14v8M5 13c1.7 0 1.7-2 3.5-2s1.8 2 3.5 2 1.8-2 3.5-2 1.8 2 3 2M12 9V5"/></svg>Alt</label>
+  <input id="age" type="number" min="1" max="120" inputmode="numeric" placeholder="z. B.: 18">
+  <button class="btn" id="btn" onclick="submitForm()">✨ ZUR FEIER EINTRETEN ✨</button>
   <div id="msg" role="alert"></div>
 </div>
 
   <!-- LỜI CHÀO THEO TÊN -->
   <div class="greet" id="greet" hidden>
-    <small>Xin chào</small>
+    <small> ✨ Hallo ✨ </small> 
     <h2 id="greetName"></h2>
-    <p class="sub">Rất vui được đón bạn đến dự tiệc! 🎈</p>
+    <p class="sub"> 🎂  Rất vui được đón bạn đến dự tiệc! 🎂 </p>
   </div>
 
   <!-- BƯỚC 2: TIỆC SINH NHẬT -->
@@ -271,7 +271,7 @@ body{background:radial-gradient(ellipse at 50% -10%,rgba(214,181,109,.16),transp
           <p>Lời chúc sẽ gửi với tên <b id="wAs"></b></p>
           <textarea id="wMsg" maxlength="300" placeholder="Viết lời chúc sinh nhật thật vui nhé..."></textarea>
           <div class="wlen"><span id="wLen">0</span>/300</div>
-          <button class="btn" id="wBtn" onclick="sendWish()">Gửi lời chúc 🎈</button>
+          <button class="btn" id="wBtn" onclick="sendWish()"> ✨ Gửi lời chúc ✨</button>
           <div class="note" id="wNote"></div>
         </div>
         <div id="wishes"></div>
@@ -289,7 +289,7 @@ const MUSIC_URL = "https://youtu.be/ZiWYzD4hgjg?si=fBtP4BiNfb5iy-RP";
 const PARTY = {
   child: "Bé Thiên",
   age: 20,
-  when: new Date("2026-12-21T17:00:00+07:00"), // 17:00 giờ Việt Nam
+  when: new Date("2026-12-21T17:00:00+04:30"), // 19:30 giờ Việt Nam
   place: "Cậu Ấm City, Đà Nẵng"
 };
 const STORAGE_KEY = "birthday_registered_v1";
@@ -541,7 +541,7 @@ function welcome(name) {
   $("greetName").textContent = name;
   $("formBox").hidden = true;
   $("greet").hidden = false;
-  setTimeout(revealParty, reduce ? 800 : 2400);     // lời chào hiện 2,4 giây
+  setTimeout(revealParty, reduce ? 800 : 4000);     // lời chào hiện 4 giây
 }
 function revealParty() {
   $("greet").hidden = true;
