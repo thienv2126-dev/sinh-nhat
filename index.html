@@ -145,11 +145,45 @@ input:focus,textarea:focus{outline:none;border-color:var(--gold2);box-shadow:0 0
 @keyframes pop{from{transform:scale(1.12)}to{transform:scale(1)}}
 @keyframes ring{0%{box-shadow:0 0 0 0 rgba(212,175,55,.55)}100%{box-shadow:0 0 0 14px rgba(212,175,55,0)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* ===== LUXURY GOLDEN BIRTHDAY – VIP ===== */
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+body{background:radial-gradient(ellipse at 50% -10%,rgba(214,181,109,.16),transparent 55%),radial-gradient(ellipse at 50% 110%,rgba(214,181,109,.07),transparent 60%),linear-gradient(180deg,#171717,#090909 55%,#050505);background-attachment:fixed}
+#dust{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.aura{position:fixed;left:50%;top:42%;width:min(140vw,980px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(232,201,120,.2),rgba(214,181,109,.07) 38%,transparent 68%);transform:translate(-50%,-50%);pointer-events:none;z-index:0;will-change:transform;animation:aura 18s ease-in-out infinite alternate}
+@keyframes aura{from{transform:translate(-50%,-50%) scale(.92)}to{transform:translate(-46%,-54%) scale(1.06)}}
+.intro{animation:rise 1.4s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+.invite{position:relative;border-radius:20px;background:linear-gradient(160deg,rgba(28,28,28,.6),rgba(9,9,9,.8));-webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);border:1px solid rgba(214,181,109,.22);box-shadow:0 40px 80px -30px rgba(0,0,0,.92),0 0 60px -20px rgba(214,181,109,.18),inset 0 1px 0 rgba(245,229,181,.12)}
+.invite::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;background:conic-gradient(from var(--ang),transparent 0 78%,rgba(245,229,181,.85) 88%,rgba(232,201,120,.25) 94%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:ring 10s linear infinite}
+@keyframes ring{to{--ang:360deg}}
+#closed{animation:drift 9s ease-in-out 1.6s infinite}
+@keyframes drift{50%{transform:translateY(-5px)}}
+.invite h1{text-transform:uppercase;letter-spacing:.12em;font-size:clamp(22px,6vw,27px);line-height:1.3;text-shadow:none;color:transparent;background:linear-gradient(100deg,#9c7330 0%,#D6B56D 22%,#E8C978 40%,#fff6d8 50%,#E8C978 60%,#D6B56D 78%,#9c7330 100%) 0 0 / 250% 100% no-repeat;-webkit-background-clip:text;background-clip:text;animation:sheen 6.5s ease-in-out infinite}
+@keyframes sheen{0%{background-position:100% 0}45%,100%{background-position:0 0}}
+.invite .sub{color:#D6B56D;font-size:14px;letter-spacing:.02em}
+.badge{position:relative;width:84px;height:84px;border:0;background:radial-gradient(circle at 34% 28%,#fff8e0 0%,#E8C978 28%,#D6B56D 55%,#8a6a2e 100%);box-shadow:0 0 0 2px #171717,0 0 0 3px #E8C978,0 14px 28px -8px rgba(0,0,0,.85),inset 0 -6px 10px rgba(60,40,10,.45),inset 0 2px 4px rgba(255,255,255,.6);animation:medal 1s cubic-bezier(.2,.7,.3,1) .3s both}
+.badge::after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 47%,transparent 60%);pointer-events:none}
+.badge svg{width:46px;height:46px}
+.badge svg path,.badge svg circle{fill:#171717}
+@keyframes medal{from{opacity:0;transform:scale(.7)}}
+.closed .tap{margin-top:20px;font-size:13px;letter-spacing:.06em;color:#D6B56D;animation:breathe 4s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.5}}
+.invite label{display:flex;align-items:center;gap:8px;margin:18px 0 8px;font-size:13px;font-weight:600;letter-spacing:.04em;color:#D6B56D}
+.invite label svg{flex:none}
+#formBox input{background:rgba(23,23,23,.6);border:1px solid rgba(214,181,109,.4);border-radius:12px;color:#F5F0E6;transition:border-color .35s ease,box-shadow .35s ease,background-color .35s ease}
+#formBox input::placeholder{color:#8f959c;opacity:1}
+#formBox input:focus{border-color:#E8C978;background:rgba(23,23,23,.8);box-shadow:0 0 0 3px rgba(232,201,120,.12),0 0 18px rgba(232,201,120,.08)}
+#btn{position:relative;overflow:hidden;margin-top:24px;padding:15px;border-radius:14px;border:1px solid rgba(245,229,181,.75);background:linear-gradient(135deg,#D6B56D 0%,#E8C978 45%,#F5E5B5 60%,#D6B56D 100%);color:#171717;font:700 15px var(--body);letter-spacing:.14em;text-transform:uppercase;box-shadow:0 10px 26px -12px rgba(214,181,109,.7),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .15s ease,box-shadow .3s ease}
+#btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);transition:left .8s ease}
+#btn:hover::after{left:120%}
+#btn:active{transform:translateY(2px)}
 </style>
 </head>
 <body>
 <canvas id="fx"></canvas>
 <canvas id="dfx" aria-hidden="true"></canvas>
+<div class="aura" aria-hidden="true"></div>
+<canvas id="dust" aria-hidden="true"></canvas>
 <div id="magic" aria-hidden="true"></div>
 <button class="music" id="music" hidden aria-label="Bật hoặc tắt nhạc">🔇</button>
 <div id="yt"></div>
@@ -168,26 +202,26 @@ input:focus,textarea:focus{outline:none;border-color:var(--gold2);box-shadow:0 0
 
   <!-- BƯỚC 0: THIỆP ĐANG ĐÓNG -->
   <div class="intro" id="intro">
-    <div class="card closed" id="closed" role="button" tabindex="0" aria-label="Chạm để mở thiệp">
-      <div class="badge">👑</div>
-      <h1>Thiệp mời sinh nhật</h1>
-      <p class="sub">Có một lời mời đặc biệt đang chờ bạn 💌</p>
-      <p class="tap">✨ Chạm để mở thiệp ✨</p>
-    </div>
+    <div class="card closed invite" id="closed" role="button" tabindex="0" aria-label="Chạm để mở thiệp">
+  <div class="badge"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 16l9 10 8-14 8 14 9-10-3 20H10z"/><circle cx="7" cy="14" r="2.6"/><circle cx="24" cy="10" r="2.8"/><circle cx="41" cy="14" r="2.6"/></svg></div>
+  <h1>Thiệp mời sinh nhật</h1>
+  <p class="sub">Đặc quyền dành riêng cho những vị khách đặc biệt.</p>
+  <p class="tap">✨Chạm để mở thiệp✨</p>
+</div>
   </div>
 
   <!-- BƯỚC 1: FORM -->
-  <div class="card form" id="formBox" hidden>
-    <div class="badge">👑</div>
-    <h1>Thiệp mời sinh nhật</h1>
-    <p class="sub">Vui lòng điền thông tin để vào dự tiệc VIP nhé</p>
-    <label for="fullname">Tên</label>
-    <input id="fullname" type="text" maxlength="60" placeholder="Ví dụ: A long" autocomplete="name">
-    <label for="age">Tuổi</label>
-    <input id="age" type="number" min="1" max="120" inputmode="numeric" placeholder="Ví dụ: 18">
-    <button class="btn" id="btn" onclick="submitForm()">Vào dự tiệc 🎉</button>
-    <div id="msg" role="alert"></div>
-  </div>
+  <div class="card form invite" id="formBox" hidden>
+  <div class="badge"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 16l9 10 8-14 8 14 9-10-3 20H10z"/><circle cx="7" cy="14" r="2.6"/><circle cx="24" cy="10" r="2.8"/><circle cx="41" cy="14" r="2.6"/></svg></div>
+  <h1>Thiệp mời sinh nhật</h1>
+  <p class="sub">Vui lòng điền thông tin để vào dự tiệc VIP nhé</p>
+  <label for="fullname"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.2-6 8-6s6.8 2 8 6"/></svg>Tên</label>
+  <input id="fullname" type="text" maxlength="60" placeholder="Ví dụ: A long" autocomplete="name">
+  <label for="age"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 21h16M5 21v-8h14v8M5 13c1.7 0 1.7-2 3.5-2s1.8 2 3.5 2 1.8-2 3.5-2 1.8 2 3 2M12 9V5"/></svg>Tuổi</label>
+  <input id="age" type="number" min="1" max="120" inputmode="numeric" placeholder="Ví dụ: 18">
+  <button class="btn" id="btn" onclick="submitForm()">Vào dự tiệc ✨</button>
+  <div id="msg" role="alert"></div>
+</div>
 
   <!-- LỜI CHÀO THEO TÊN -->
   <div class="greet" id="greet" hidden>
@@ -732,6 +766,50 @@ function renderTicker(items) {
   track.append(group(), group());   // hai vòng giống nhau để chạy liền mạch
   track.style.animationDuration = Math.max(15, track.firstChild.offsetWidth / 60) + "s";
 }
+
+// ===== Bụi vàng nền chạy liên tục + tia lấp lánh thỉnh thoảng =====
+const dust = $("dust"), uctx = dust.getContext("2d");
+const gdot = dotSprite("#E8C978"), gstar = starSprite("#F5E5B5");
+let motes = [], glints = [], nextGlint = 1, lastD = 0;
+function sizeDust() {
+  dust.width = innerWidth * DPR; dust.height = innerHeight * DPR;
+  uctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  const n = Math.min(90, Math.round(innerWidth * innerHeight / 14000));   // số hạt theo diện tích màn hình
+  motes = Array.from({ length: n }, () => ({
+    x: Math.random() * innerWidth, y: Math.random() * innerHeight,
+    r: .6 + Math.random() * 1.6, vy: .04 + Math.random() * .1, vx: (Math.random() - .5) * .05,
+    ph: Math.random() * 6.28, tw: .25 + Math.random() * .5, star: Math.random() < .2
+  }));
+}
+function dustFrame(now) {
+  const t = now / 1000, dt = lastD ? Math.min(.05, t - lastD) : 0;
+  lastD = t;
+  uctx.clearRect(0, 0, innerWidth, innerHeight);
+  uctx.globalCompositeOperation = "lighter";
+  for (const m of motes) {
+    m.y -= m.vy * dt * 60;                                  // trôi chậm lên trên
+    m.x += Math.sin(t * .4 + m.ph) * m.vx * dt * 60;
+    if (m.y < -8) { m.y = innerHeight + 8; m.x = Math.random() * innerWidth; }
+    const d = m.r * 5;
+    uctx.globalAlpha = .3 + .35 * (.5 + .5 * Math.sin(m.tw * t + m.ph));
+    uctx.drawImage(m.star ? gstar : gdot, m.x - d / 2, m.y - d / 2, d, d);
+  }
+  if (t > nextGlint) {                                      // tia lấp lánh xuất hiện ngẫu nhiên
+    glints.push({ x: Math.random() * innerWidth, y: Math.random() * innerHeight * .85, t0: t, s: 24 + Math.random() * 20 });
+    nextGlint = t + 2.5 + Math.random() * 3;
+  }
+  glints = glints.filter(g => t - g.t0 < 1.6);
+  for (const g of glints) {
+    const e = Math.sin(Math.PI * (t - g.t0) / 1.6);
+    uctx.globalAlpha = .85 * e;
+    uctx.drawImage(gstar, g.x - g.s * e / 2, g.y - g.s * e / 2, g.s * e, g.s * e);
+  }
+  uctx.globalAlpha = 1; uctx.globalCompositeOperation = "source-over";
+  if (!reduce) requestAnimationFrame(dustFrame);
+}
+sizeDust();
+addEventListener("resize", sizeDust);
+requestAnimationFrame(dustFrame);
 renderTicker([]);
 loadWishes();
 setInterval(loadWishes, 20000);
