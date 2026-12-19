@@ -305,7 +305,7 @@ let myName = "", lastItems = null, wishSig = "", tickerSig = "";
 $("pDate").textContent = PARTY.when.toLocaleDateString("vi-VN", { ...TZ, day: "2-digit", month: "2-digit", year: "numeric" });
 $("pTime").textContent = PARTY.when.toLocaleTimeString("vi-VN", { ...TZ, hour: "2-digit", minute: "2-digit", hour12: false });
 $("pPlace").textContent = PARTY.place;
-$("map").href = "https://map.coccoc.com/map/1400168357935170?query=c%E1%BA%ADu%20%E1%BA%A5m%20City&zoom=16&borders=16.017614851927178,108.21824001901888,16.025637667425414,108.2303421460939";
+$("map").href = "https://maps.app.goo.gl/Jod3mmENaJ1YcJBX7";
 [...`${PARTY.child} tròn ${PARTY.age} tuổi! 🎉`].forEach((ch, i) => {
   const s = document.createElement("span");
   s.textContent = ch === " " ? "\u00a0" : ch;
